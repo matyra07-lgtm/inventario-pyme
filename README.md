@@ -49,3 +49,6 @@ python main.py
 
 ## Impacto tecnológico en la sociedad
 Las soluciones informáticas sencillas permiten a pequeños emprendedores acceder a herramientas de gestión que antes eran exclusivas de grandes empresas, mejorando su organización y competitividad.
+
+## Video Demostrativo
+[Ver video en Google](https://drive.google.com/drive/folders/1oKLfMaom8Uoo-wfyDS9FW4zNXF3nDtmL?usp=drive_link)
