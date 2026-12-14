@@ -1,0 +1,11 @@
+# Datos generados al usar el programa
+datos_inventario.json
+
+# Archivos temporales de Python
+__pycache__/
+*.pyc
+
+# Archivos del sistema / editor
+.DS_Store
+.vscode/
+.idea/
