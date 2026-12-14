@@ -4,10 +4,10 @@
 **Tema:** El impacto de las nuevas tecnologías en la sociedad: desarrollo y proyección de soluciones informáticas
 
 ## Integrante
-- [Tu nombre completo] (trabajo individual)
+- Alan Racines (trabajo individual)
 
 ## Fecha
-[DD/MM/AAAA]
+13 de Diciembre de 2026
 
 ## Objetivo del sistema
 Digitalizar el control de inventario y ventas de pequeños negocios (tiendas de barrio, emprendimientos) que hoy lo llevan en cuadernos, reduciendo errores, pérdidas por falta de stock y tiempo de registro.
